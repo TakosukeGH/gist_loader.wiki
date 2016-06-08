@@ -1,3 +1,2 @@
-Welcome to the gist_loder wiki!
-
+Usage [en](Usage) | [ja](Usage.ja)
 
