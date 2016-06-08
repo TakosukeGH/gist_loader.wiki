@@ -1,5 +1,12 @@
 # 使い方
 
+## インストール方法
+
+1. [Tagsページ](https://github.com/TakosukeGH/gist_loader/tags)から最新のアドオンをダウンロードし、zipファイルを展開する。
+1. gist_loader-x.x.xフォルダの中のgist_loaderフォルダをBlenderのアドオンフォルダへコピーする
+
+## 使用方法
+
 1. アドオンをBlenderにインストールする
 1. Blenderでテキストエディタを表示する
 1. 「ビュー > プロパティ」メニューか「Ctrl + T」ショートカットでプロパティパネルを表示させる
