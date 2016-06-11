@@ -1,2 +1,2 @@
-Usage [en](Usage) | [ja](Usage.ja)
+The User Guide [en](The User Guide) | [ja](ユーザーガイド)
 
