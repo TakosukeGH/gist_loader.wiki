@@ -1,2 +1,2 @@
-The User Guide [en](The User Guide) | [ja](ユーザーガイド)
+The User Guide - [English](The User Guide) | [日本語](ユーザーガイド)
 
